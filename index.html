@@ -93,7 +93,8 @@ h2{font-size:clamp(25px,3.6vw,34px);font-weight:700;letter-spacing:-.028em}
 .work{display:grid;gap:26px}
 .wcard{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}
 .wcard:hover{border-color:#39404c}
-.wcard-vert{display:grid;grid-template-columns:minmax(270px,330px) minmax(0,1fr);align-items:center}
+.wcard-vert{display:grid;grid-template-columns:minmax(270px,330px) minmax(0,1fr);align-items:center;scroll-margin-top:84px}
+.wcard-vert .wbody p{word-break:keep-all}
 .vstage{position:relative;background:#050608;display:flex;align-items:center;justify-content:center;padding:18px;border-right:1px solid var(--line)}
 .vframe{position:relative;width:100%;aspect-ratio:1080/1936;border-radius:10px;overflow:hidden;background:#000;box-shadow:0 18px 46px -14px rgba(0,0,0,.85);border:1px solid rgba(255,255,255,.08)}
 .vframe video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
@@ -319,7 +320,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:v
       <div class="vstage">
         <div class="vframe">
           <video id="teaser-vid" controls playsinline preload="metadata" poster="./faces_teaser_poster.jpg">
-            <source src="./faces_teaser_49s.mp4" type="video/mp4">
+            <source src="./faces_teaser_49s.mp4?v=20270102" type="video/mp4">
           </video>
           <button class="vplay" id="teaser-play" type="button" aria-label="Play teaser video">
             <span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
