@@ -207,12 +207,6 @@ h2{font-size:clamp(25px,3.6vw,34px);font-weight:700;letter-spacing:-.028em}
 .ftnote{margin-top:16px;color:var(--tx2);font-size:13.5px;line-height:1.62;max-width:820px}
 
 /* FEST */
-.festwrap{display:flex;gap:34px;align-items:flex-start}
-.poster{flex:none;width:264px}
-.poster img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);box-shadow:0 22px 55px -20px rgba(0,0,0,.85)}
-.poster .pcap{font-size:11.5px;color:var(--tx3);text-align:center;margin-top:11px;letter-spacing:.04em}
-.festcol{flex:1;min-width:0}
-@media(max-width:820px){.festwrap{flex-direction:column;gap:26px}.poster{width:210px;margin:0 auto}}
 .fest{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:11px}
 .fitem{display:flex;align-items:flex-start;gap:11px;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:14px 16px;font-size:13.6px}
 .fdot{flex:none;width:6px;height:6px;border-radius:50%;background:var(--ac);margin-top:7px}
@@ -277,10 +271,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 #work{padding-top:39px}
 #work .shead{margin-bottom:22px}
 .work-featured{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
-#faces-teaser{grid-template-columns:clamp(180px,23vw,264px) minmax(0,1fr);grid-template-rows:1fr 1fr;align-items:start}
+#faces-teaser{grid-template-columns:clamp(194px,25vw,302px) minmax(0,1fr);grid-template-rows:auto 1fr;align-items:start}
 #faces-teaser .vstage{grid-column:1;grid-row:1 / span 2;align-self:stretch;padding:13px}
 #faces-teaser .wbody,#dexter-2026 .wbody{padding:22px}
-#faces-teaser .teaser-intro{grid-column:2;align-self:end;padding-bottom:4px}
+#faces-teaser .teaser-intro{grid-column:2;align-self:start;padding-bottom:4px}
 #faces-teaser .teaser-copy{grid-column:2;align-self:start;padding-top:5px}
 #faces-teaser .wtag{letter-spacing:.06em}
 .case-detail{display:grid;grid-template-columns:80px minmax(0,1fr);align-items:start;gap:15px;margin-top:18px;padding:15px;background:#0d1015;border:1px solid var(--line);border-radius:10px}
@@ -293,11 +287,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .case-credits .dxgrid{margin-top:12px}
 @media(min-width:1000px){.case-credits .dxgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
 #dexter-2026 .dxinfo{line-height:1.37;overflow-wrap:anywhere}
-.festival-list{padding:20px 22px}
-.festival-list h3{margin-bottom:14px}
-.festival-list .festwrap{gap:22px}
-.festival-list .poster{width:190px}
-.festival-list .fest{grid-template-columns:repeat(2,minmax(0,1fr))}
+.festival-list{margin-top:17px;padding-top:14px;border-top:1px solid var(--line)}
+.festival-list h4{font-size:16px;line-height:1.4;margin-bottom:10px}
+.festival-list .fest{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.festival-list .fitem{padding:9px 11px}
+@media(max-width:900px){.festival-list .fest{grid-template-columns:minmax(0,1fr)}}
 .workflow-demo{margin:22px 0 0;max-width:825px}
 .workflow-demo figcaption{display:grid;gap:4px;margin-bottom:12px}
 .workflow-demo figcaption strong{font-size:17px}
@@ -334,12 +328,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   #faces-teaser .teaser-intro h3{margin-bottom:0}
   #faces-teaser .teaser-copy{align-self:stretch}
   #faces-teaser .vstage{width:100%;border-right:0;border-top:1px solid var(--line);border-bottom:0}
-  #faces-teaser .vframe{max-width:208px}
+  #faces-teaser .vframe{max-width:240px}
   #dexter-2026 .wbody,#llm-3d .wbody{padding:17px}
   .case-detail{grid-template-columns:62px minmax(0,1fr);padding:10px;gap:10px}
-  .festival-list{padding-inline:14px}
-  .festival-list .fest{grid-template-columns:1fr}
-  .festival-list .poster{width:min(170px,100%)}
 }
 
 </style>
@@ -409,7 +400,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
       </div>
       <div class="vstage">
         <div class="vframe">
-          <video id="teaser-vid" controls playsinline preload="none" poster="./faces_teaser_poster.jpg">
+          <video id="teaser-vid" controls playsinline preload="none" poster="./faces_poster.jpg">
             <source src="./faces_teaser_49s.mp4?v=20270102" type="video/mp4">
           </video>
           <button class="vplay" id="teaser-play" type="button" aria-label="Play teaser video">
@@ -420,7 +411,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
       <div class="wbody teaser-copy">
         <p>I wrote, directed, and finished this short. It was officially selected at 8 international AI film festivals. The full film is available on request.</p>
         <div class="wmeta"><span class="chip">Direction</span><span class="chip">Generative Video</span><span class="chip">VFX Finish</span><span class="chip">Sound &amp; Edit</span></div>
-        <a class="wlink" href="#festivals">View all 8 festival selections →</a>
+        <div class="festival-list" id="festivals" role="group" aria-labelledby="festival-title">
+          <h4 id="festival-title">All 8 international AI film festival selections</h4>
+          <div class="fest">
+            <div class="fitem"><span class="fdot"></span><div>AI Film Awards <b>Cannes</b> 2026</div></div>
+            <div class="fitem"><span class="fdot"></span><div><b>Las Vegas</b> AI Film Festival</div></div>
+            <div class="fitem"><span class="fdot"></span><div><b>Seoul</b> International AI Film Festival 2025</div></div>
+            <div class="fitem"><span class="fdot"></span><div>AIFilm Awards <b>Bali</b> 2025</div></div>
+            <div class="fitem"><span class="fdot"></span><div><b>Pulse of Animation</b> Festival 2025</div></div>
+            <div class="fitem"><span class="fdot"></span><div><b>Australian AI</b> Festival 2025</div></div>
+            <div class="fitem"><span class="fdot"></span><div><b>Nikola Tesla</b> Film Festival 2025</div></div>
+            <div class="fitem"><span class="fdot"></span><div><b>Hollywood</b> AI Short Film Awards 2026</div></div>
+          </div>
+        </div>
       </div>
     </div>
     <div class="wcard" id="dexter-2026">
@@ -495,27 +498,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
       </figure>
       <div class="wmeta"><span class="chip">LLM + Blender (MCP)</span></div>
     </div>
-  </div>
-  <div class="wcard festival-list" id="festivals" role="group" aria-labelledby="festival-title">
-    <h3 id="festival-title">All 8 international AI film festival selections</h3>
-  <div class="festwrap">
-  <div class="poster">
-    <a href="#faces-teaser"><img src="faces_poster.jpg" alt="MONO MARS: Faces of the Unknown — official poster" width="620" height="1106" loading="lazy"></a>
-    <div class="pcap">MONO MARS: Faces of the Unknown (2025)</div>
-  </div>
-  <div class="festcol">
-  <div class="fest">
-    <div class="fitem"><span class="fdot"></span><div>AI Film Awards <b>Cannes</b> 2026</div></div>
-    <div class="fitem"><span class="fdot"></span><div><b>Las Vegas</b> AI Film Festival</div></div>
-    <div class="fitem"><span class="fdot"></span><div><b>Seoul</b> International AI Film Festival 2025</div></div>
-    <div class="fitem"><span class="fdot"></span><div>AIFilm Awards <b>Bali</b> 2025</div></div>
-    <div class="fitem"><span class="fdot"></span><div><b>Pulse of Animation</b> Festival 2025</div></div>
-    <div class="fitem"><span class="fdot"></span><div><b>Australian AI</b> Festival 2025</div></div>
-    <div class="fitem"><span class="fdot"></span><div><b>Nikola Tesla</b> Film Festival 2025</div></div>
-    <div class="fitem"><span class="fdot"></span><div><b>Hollywood</b> AI Short Film Awards 2026</div></div>
-  </div>
-  </div>
-  </div>
   </div>
   </div>
 </div></section>
