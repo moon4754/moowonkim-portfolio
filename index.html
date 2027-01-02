@@ -39,7 +39,6 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .navlinks{display:flex;gap:26px;font-size:13.5px;color:var(--tx2);font-weight:500;white-space:nowrap}
 .navlinks a:hover{color:var(--tx)}
 @media(max-width:1020px){.navlinks{gap:17px;font-size:13px}}
-@media(max-width:760px){.navlinks{display:none}}
 .navright{display:flex;align-items:center;gap:18px}
 .langsw{font-size:12.5px;font-weight:700;letter-spacing:.02em;color:var(--tx2);border:1px solid var(--line);
   background:var(--card);padding:6px 13px;border-radius:100px;transition:.18s;white-space:nowrap}
@@ -57,7 +56,6 @@ h1{font-size:clamp(38px,6.4vw,68px);font-weight:800;letter-spacing:-.035em;line-
 .role i{font-style:normal;color:var(--tx3);font-weight:400;padding:0 3px}
 .lede{font-size:clamp(15.5px,1.9vw,18.5px);color:var(--tx2);max-width:660px;font-weight:400}
 .lede b{color:var(--tx);font-weight:600}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:8px;font-size:14.5px;font-weight:600;transition:.18s;border:1px solid transparent}
 .btn-p{background:var(--ac);color:#fff}
 .btn-p:hover{background:#ff7050;transform:translateY(-1px)}
@@ -269,9 +267,7 @@ header .hphoto{width:168px}
 header .hphoto img{border-radius:13px}
 header .role{margin-bottom:13px;color:var(--tx)}
 header .role span{color:var(--ac)}
-header .cta{margin-top:20px}
 .btn-p{color:#101318}
-.navtoggle{display:none}
 .hero-proof{display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px;border-block:1px solid var(--line)}
 .hero-proof a{display:flex;align-items:center;gap:10px;padding:13px 15px 13px 0;min-height:44px}
 .hero-proof a+a{border-left:1px solid var(--line);padding-left:15px}
@@ -296,10 +292,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .case-credits h4{font-size:16px;line-height:1.4}
 .case-credits .dxgrid{margin-top:12px}
 @media(min-width:1000px){.case-credits .dxgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
-.festival-disclosure summary{cursor:pointer;font-weight:650;line-height:1.5;padding-block:9px}
 #dexter-2026 .dxinfo{line-height:1.37;overflow-wrap:anywhere}
-.festival-disclosure{padding:7px 22px}
-.festival-disclosure .festwrap{padding-bottom:18px}
+.festival-list{padding:20px 22px}
+.festival-list h3{margin-bottom:14px}
+.festival-list .festwrap{gap:22px}
+.festival-list .poster{width:190px}
+.festival-list .fest{grid-template-columns:repeat(2,minmax(0,1fr))}
 .workflow-demo{margin:22px 0 0;max-width:825px}
 .workflow-demo figcaption{display:grid;gap:4px;margin-bottom:12px}
 .workflow-demo figcaption strong{font-size:17px}
@@ -309,10 +307,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .experience-reel{margin-top:28px;max-width:760px}
 .work-featured .wmeta{gap:5px}
 @media(max-width:760px){
-  nav .navright{gap:8px}
-  .navtoggle{display:inline-flex;align-items:center;min-height:44px;color:var(--tx);padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);font:inherit;font-size:14px;cursor:pointer}
-  .navlinks.is-open{position:absolute;display:grid;top:100%;right:16px;min-width:170px;padding:7px;background:var(--card);border:1px solid var(--line);border-radius:9px;box-shadow:0 12px 25px #0008;gap:0}
-  .navlinks a{display:flex;align-items:center;min-height:44px;padding:4px 12px;color:var(--tx);white-space:normal}
+  nav .wrap{display:grid;grid-template-columns:1fr auto;grid-template-rows:44px auto;height:auto}
+  nav .navright{display:contents}
+  nav .langsw{grid-column:2;grid-row:1;justify-self:end}
+  .navlinks{grid-column:1 / -1;grid-row:2;justify-content:space-between;gap:3px}
+  .navlinks a{display:flex;align-items:center;justify-content:center;min-height:44px;padding-inline:4px;color:var(--tx);font-size:12px}
+  section[id],#faces-teaser,#dexter-2026,#llm-3d,#festivals,#theatrical-reel{scroll-margin-top:103px}
+  #top{scroll-margin-top:89px}
   header{padding:27px 0 23px}
   header .htop{grid-template-columns:minmax(0,1fr) 65px;gap:12px;align-items:start}
   header .hphoto{width:65px;margin-top:4px}
@@ -320,8 +321,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   header h1{font-size:clamp(30px,8vw,40px)}
   header .role{font-size:15px;line-height:1.4;margin-bottom:10px}
   header .lede{font-size:14px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
-  header .cta{gap:7px;margin-top:13px;margin-right:-77px}
-  header .cta .btn{padding:10px 12px;min-height:44px;font-size:13px}
   .hero-proof{margin-top:17px}
   .hero-proof a{display:grid;align-content:start;gap:5px;padding:9px 5px 9px 0}
   .hero-proof a+a{padding-left:7px}
@@ -338,7 +337,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   #faces-teaser .vframe{max-width:208px}
   #dexter-2026 .wbody,#llm-3d .wbody{padding:17px}
   .case-detail{grid-template-columns:62px minmax(0,1fr);padding:10px;gap:10px}
-  .festival-disclosure{padding-inline:14px}
+  .festival-list{padding-inline:14px}
+  .festival-list .fest{grid-template-columns:1fr}
+  .festival-list .poster{width:min(170px,100%)}
 }
 
 </style>
@@ -371,7 +372,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 <nav aria-label="Portfolio navigation"><div class="wrap">
   <a class="logo" href="#top">MOOWON<span>.</span>KIM</a>
   <div class="navright">
-    <button class="navtoggle" type="button" aria-expanded="false" aria-controls="site-links">Menu</button>
     <div class="navlinks" id="site-links">
       <a href="#work">Work</a><a href="#audience">MONO MARS</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
     </div>
@@ -384,11 +384,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
     <div class="hleft">
       <h1>Moowon Kim</h1>
       <div class="role">AI Creative Director <span aria-hidden="true">·</span> AI VFX Lead</div>
-      <p class="lede">I direct AI films and lead generative VFX for film and OTT. I bring 15+ years of VFX experience, including work at ILM, Dexter Studios, and CGTALE.</p>
-      <div class="cta">
-        <a class="btn btn-p" href="#work">View Selected Work</a>
-        <a class="btn btn-s" href="./Moowon_Kim_CV_AI_Creative_2026.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
-      </div>
+      <p class="lede">I lead immersive content production at Studio Acorn and direct AI films. My 15+ years in VFX include work at ILM, Dexter Studios, and CGTALE.</p>
     </div>
     <div class="hphoto"><img src="moowon.jpg" alt="Moowon Kim" width="720" height="728"></div>
   </div>
@@ -500,8 +496,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
       <div class="wmeta"><span class="chip">LLM + Blender (MCP)</span></div>
     </div>
   </div>
-  <details class="wcard festival-disclosure" id="festivals">
-    <summary>All 8 international AI film festival selections</summary>
+  <div class="wcard festival-list" id="festivals" role="group" aria-labelledby="festival-title">
+    <h3 id="festival-title">All 8 international AI film festival selections</h3>
   <div class="festwrap">
   <div class="poster">
     <a href="#faces-teaser"><img src="faces_poster.jpg" alt="MONO MARS: Faces of the Unknown — official poster" width="620" height="1106" loading="lazy"></a>
@@ -520,7 +516,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   </div>
   </div>
   </div>
-  </details>
+  </div>
   </div>
 </div></section>
 
@@ -694,6 +690,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
     <h2>From ILM to AI-native direction</h2>
   </div>
   <div class="tl">
+    <div class="titem now" id="studio-acorn">
+      <div class="tdate">Oct 2026 — Present · Seoul</div>
+      <div class="tco">Studio Acorn</div>
+      <div class="trole">Lead Producer, Immersive Content</div>
+      <div class="tdesc">Lead planning and production for immersive films, exhibition media, and animation. Current work includes a 13-minute three-wall MONO MARS film and a vertical entrance film for Korea Aerospace University’s climate experience hall.</div>
+    </div>
     <div class="titem">
       <div class="tdate">Feb 2026 — Oct 2026 · Seoul</div>
       <div class="tco">Dexter Studios</div>
@@ -776,7 +778,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
     <a class="btn btn-s" href="https://www.linkedin.com/in/moowon-kim-cgtale/" target="_blank" rel="noopener">LinkedIn</a>
     <a class="btn btn-s" href="https://www.instagram.com/mono_mars/" target="_blank" rel="noopener">Instagram</a>
     <a class="btn btn-s" href="https://www.youtube.com/@monomars" target="_blank" rel="noopener">YouTube</a>
-    <a class="btn btn-s" href="./Moowon_Kim_CV_AI_Creative_2026.pdf" target="_blank" rel="noopener">CV (PDF)</a>
   </div>
 </div></section>
 
@@ -925,36 +926,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 </script>
 
 <script>
-/* Portfolio navigation, disclosures, and video controls */
+/* Video controls */
 (function(){
-  var toggle = document.querySelector('.navtoggle');
-  var nav = document.getElementById('site-links');
-  function menu(open) {
-    nav.classList.toggle('is-open', open);
-    toggle.setAttribute('aria-expanded', String(open));
-  }
-  toggle.addEventListener('click', function(){ menu(toggle.getAttribute('aria-expanded') !== 'true'); });
-  nav.addEventListener('click', function(event){ if (event.target.closest('a')) menu(false); });
-  document.addEventListener('keydown', function(event){
-    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
-      menu(false);
-      toggle.focus();
-    }
-  });
-  function revealFestivalList(){
-    if (location.hash === '#festivals') {
-      var details = document.getElementById('festivals');
-      if (!details.open) {
-        details.open = true;
-        details.scrollIntoView({block:'start'});
-      }
-    }
-  }
-  document.querySelectorAll('a[href="#festivals"]').forEach(function(link){
-    link.addEventListener('click', function(){ document.getElementById('festivals').open = true; });
-  });
-  window.addEventListener('hashchange', revealFestivalList);
-  revealFestivalList();
   document.querySelectorAll('.vframe .vplay').forEach(function(button){
     var video = button.parentElement.querySelector('video');
     button.addEventListener('click', function(){ video.play().catch(function(){}); });
