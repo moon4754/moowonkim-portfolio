@@ -261,8 +261,9 @@ header{padding:51px 0 38px}
 header .htop{display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:32px;align-items:center}
 header .hphoto{width:168px}
 header .hphoto img{border-radius:13px}
-header .role{margin-bottom:13px;color:var(--tx)}
-header .role span{color:var(--ac)}
+header .role{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 0;max-width:none;margin-bottom:13px;color:var(--tx)}
+header .role .role-item{white-space:nowrap}
+header .role .role-item i{color:var(--tx2);padding-inline:7px}
 .btn-p{color:#101318}
 .hero-proof{display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px;border-block:1px solid var(--line)}
 .hero-proof a{display:flex;align-items:center;gap:10px;padding:13px 15px 13px 0;min-height:44px}
@@ -373,7 +374,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   <div class="htop">
     <div class="hleft">
       <h1>김무원</h1>
-      <div class="role">AI 크리에이티브 디렉터 <span aria-hidden="true">·</span> AI VFX 리드</div>
+      <div class="role"><span class="role-item">AI 크리에이티브 디렉터</span> <span class="role-item"><i aria-hidden="true">|</i> 시네마틱 AI 아티스트</span> <span class="role-item"><i aria-hidden="true">|</i> AI 필름메이커</span> <span class="role-item"><i aria-hidden="true">|</i> CG 슈퍼바이저</span> <span class="role-item"><i aria-hidden="true">|</i> 3D 아티스트</span></div>
       <p class="lede">현재 스튜디오에이콘에서 실감영상 제작을 총괄하고 AI 영화를 연출합니다. ILM·덱스터스튜디오·CGTALE에서 일하며 쌓은 VFX 경력은 15년 이상입니다.</p>
     </div>
     <div class="hphoto"><img src="moowon.jpg" alt="김무원" width="720" height="728"></div>

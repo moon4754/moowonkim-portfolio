@@ -259,8 +259,9 @@ header{padding:51px 0 38px}
 header .htop{display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:32px;align-items:center}
 header .hphoto{width:168px}
 header .hphoto img{border-radius:13px}
-header .role{margin-bottom:13px;color:var(--tx)}
-header .role span{color:var(--ac)}
+header .role{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 0;max-width:none;margin-bottom:13px;color:var(--tx)}
+header .role .role-item{white-space:nowrap}
+header .role .role-item i{color:var(--tx2);padding-inline:7px}
 .btn-p{color:#101318}
 .hero-proof{display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px;border-block:1px solid var(--line)}
 .hero-proof a{display:flex;align-items:center;gap:10px;padding:13px 15px 13px 0;min-height:44px}
@@ -374,7 +375,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   <div class="htop">
     <div class="hleft">
       <h1>Moowon Kim</h1>
-      <div class="role">AI Creative Director <span aria-hidden="true">·</span> AI VFX Lead</div>
+      <div class="role"><span class="role-item">AI Creative Director</span> <span class="role-item"><i aria-hidden="true">|</i> Cinematic AI Artist</span> <span class="role-item"><i aria-hidden="true">|</i> AI Filmmaker</span> <span class="role-item"><i aria-hidden="true">|</i> CG Supervisor</span> <span class="role-item"><i aria-hidden="true">|</i> 3D Artist</span></div>
       <p class="lede">I lead immersive content production at Studio Acorn and direct AI films. My 15+ years in VFX include work at ILM, Dexter Studios, and CGTALE.</p>
     </div>
     <div class="hphoto"><img src="moowon.jpg" alt="Moowon Kim" width="720" height="728"></div>
