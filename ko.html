@@ -282,11 +282,11 @@ header .cta{margin-top:20px}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ac2);outline-offset:4px}
 #work{padding-top:39px}
 #work .shead{margin-bottom:22px}
-.work-featured{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:20px;align-items:start}
-#faces-teaser{grid-template-columns:minmax(135px,.75fr) minmax(0,1.25fr);grid-template-rows:auto 1fr;align-items:start}
+.work-featured{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+#faces-teaser{grid-template-columns:clamp(180px,23vw,264px) minmax(0,1fr);grid-template-rows:1fr 1fr;align-items:start}
 #faces-teaser .vstage{grid-column:1;grid-row:1 / span 2;align-self:stretch;padding:13px}
 #faces-teaser .wbody,#dexter-2026 .wbody{padding:22px}
-#faces-teaser .teaser-intro{grid-column:2;align-self:start;padding-bottom:4px}
+#faces-teaser .teaser-intro{grid-column:2;align-self:end;padding-bottom:4px}
 #faces-teaser .teaser-copy{grid-column:2;align-self:start;padding-top:5px}
 #faces-teaser .wtag{letter-spacing:.06em}
 .case-detail{display:grid;grid-template-columns:80px minmax(0,1fr);align-items:start;gap:15px;margin-top:18px;padding:15px;background:#0d1015;border:1px solid var(--line);border-radius:10px}
@@ -294,9 +294,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .case-detail h4{font-size:15px;line-height:1.42;margin-bottom:5px}
 .case-detail p{font-size:14px}
 .case-detail .wlink{font-size:13px;margin-top:8px}
-.case-disclosure{margin-top:17px;border-top:1px solid var(--line);padding-top:8px}
-.case-disclosure summary,.festival-disclosure summary{cursor:pointer;font-weight:650;line-height:1.5;padding-block:9px}
-.case-disclosure .dxgrid{margin-top:12px}
+.case-credits{margin-top:17px;border-top:1px solid var(--line);padding-top:15px}
+.case-credits h4{font-size:16px;line-height:1.4}
+.case-credits .dxgrid{margin-top:12px}
+@media(min-width:1000px){.case-credits .dxgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.festival-disclosure summary{cursor:pointer;font-weight:650;line-height:1.5;padding-block:9px}
 #dexter-2026 .dxinfo{line-height:1.37;overflow-wrap:anywhere}
 .festival-disclosure{padding:7px 22px}
 .festival-disclosure .festwrap{padding-bottom:18px}
@@ -308,10 +310,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .vplay[hidden]{display:none}
 .experience-reel{margin-top:28px;max-width:760px}
 .work-featured .wmeta{gap:5px}
-@media(max-width:980px){
-  .work-featured{grid-template-columns:1fr}
-  #faces-teaser{grid-template-columns:minmax(140px,210px) minmax(0,1fr)}
-}
 @media(max-width:760px){
   nav .navright{gap:8px}
   .navtoggle{display:inline-flex;align-items:center;min-height:44px;color:var(--tx);padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);font:inherit;font-size:14px;cursor:pointer}
@@ -441,38 +439,38 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
             <a class="wlink" href="https://www.youtube.com/watch?v=uNH8EzpZ7dU" target="_blank" rel="noopener">넷플릭스 코리아 홍보 영상 보기 <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <details class="case-disclosure">
-          <summary>참여 프로젝트 보기</summary>
-        <div class="dxgrid">
-          <div class="dxcard">
-            <div class="dxposter"><img src="posters/east_palace.jpg" alt="The East Palace (2026) official poster" loading="lazy"></div>
-            <div class="dxinfo"><b>동궁</b><br>넷플릭스 시리즈, 광고 포함 · 2026년 7월</div>
-          </div>
-          <div class="dxcard">
-            <div class="dxposter"><img src="posters/kungfu_soccer.jpg" alt="Kung Fu Soccer (2026) official poster" loading="lazy"></div>
-            <div class="dxinfo"><b>소림축구2</b> (쿵푸사커)<br>영화 · 2026년 7월 중국 개봉</div>
-          </div>
-          <div class="dxcard">
-            <div class="dxposter"><img src="posters/100_days.jpg" alt="100 Days of Lies (2026) official poster" loading="lazy"></div>
-            <div class="dxinfo"><b>100일의 거짓말</b><br>tvN 시리즈, 넷플릭스 공개 · 2026년 10월</div>
-          </div>
-          <div class="dxcard">
-            <div class="dxposter"><img src="posters/paradise_lost.jpg" alt="Paradise Lost (2026) official poster" loading="lazy"></div>
-            <div class="dxinfo"><b>실낙원</b><br>영화 · 2026년 10월</div>
-          </div>
-          <div class="dxcard">
-            <div class="dxposter"><img src="posters/gift.jpg" alt="Gift (2026) official poster" loading="lazy"></div>
-            <div class="dxinfo"><b>기프트</b><br>tvN 시리즈, 넷플릭스 공개 · 2026년 12월</div>
-          </div>
-          <div class="dxcard">
-            <div class="dxposter dxnda">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8h-1V6A5 5 0 0 0 7 6v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zM9 6a3 3 0 0 1 6 0v2H9V6zm3 12a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg>
-              <span>NDA · TBA</span>
+        <div class="case-credits" role="group" aria-labelledby="dexter-credits-title">
+          <h4 id="dexter-credits-title">참여 프로젝트</h4>
+          <div class="dxgrid">
+            <div class="dxcard">
+              <div class="dxposter"><img src="posters/east_palace.jpg" alt="The East Palace (2026) official poster" loading="lazy"></div>
+              <div class="dxinfo"><b>동궁</b><br>넷플릭스 시리즈, 광고 포함 · 2026년 7월</div>
             </div>
-            <div class="dxinfo"><b>미공개 작품 3편</b><br>공개 후 제목 표기</div>
+            <div class="dxcard">
+              <div class="dxposter"><img src="posters/kungfu_soccer.jpg" alt="Kung Fu Soccer (2026) official poster" loading="lazy"></div>
+              <div class="dxinfo"><b>소림축구2</b> (쿵푸사커)<br>영화 · 2026년 7월 중국 개봉</div>
+            </div>
+            <div class="dxcard">
+              <div class="dxposter"><img src="posters/100_days.jpg" alt="100 Days of Lies (2026) official poster" loading="lazy"></div>
+              <div class="dxinfo"><b>100일의 거짓말</b><br>tvN 시리즈, 넷플릭스 공개 · 2026년 10월</div>
+            </div>
+            <div class="dxcard">
+              <div class="dxposter"><img src="posters/paradise_lost.jpg" alt="Paradise Lost (2026) official poster" loading="lazy"></div>
+              <div class="dxinfo"><b>실낙원</b><br>영화 · 2026년 10월</div>
+            </div>
+            <div class="dxcard">
+              <div class="dxposter"><img src="posters/gift.jpg" alt="Gift (2026) official poster" loading="lazy"></div>
+              <div class="dxinfo"><b>기프트</b><br>tvN 시리즈, 넷플릭스 공개 · 2026년 12월</div>
+            </div>
+            <div class="dxcard">
+              <div class="dxposter dxnda">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8h-1V6A5 5 0 0 0 7 6v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zM9 6a3 3 0 0 1 6 0v2H9V6zm3 12a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg>
+                <span>NDA · TBA</span>
+              </div>
+              <div class="dxinfo"><b>미공개 작품 3편</b><br>공개 후 제목 표기</div>
+            </div>
           </div>
         </div>
-        </details>
         <div class="wmeta"><span class="chip">AI VFX 팀장</span><span class="chip">생성형 AI</span><span class="chip">영화·시리즈</span></div>
       </div>
     </div>
