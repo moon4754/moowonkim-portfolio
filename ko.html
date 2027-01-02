@@ -261,6 +261,90 @@ footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:v
           mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M18 8h-1V6A5 5 0 0 0 7 6v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zM9 6a3 3 0 0 1 6 0v2H9V6zm3 12a2 2 0 1 1 0-4 2 2 0 0 1 0 4z'/></svg>") center/contain no-repeat}
 .pwhint code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:700;color:var(--ac);
   background:rgba(255,92,57,.12);border-radius:4px;padding:1px 6px;letter-spacing:.08em;user-select:all}
+
+/* Portfolio hierarchy and evidence cards */
+section[id],#faces-teaser,#dexter-2026,#llm-3d,#festivals,#theatrical-reel{scroll-margin-top:82px}
+#top{scroll-margin-top:62px}
+header{padding:51px 0 38px}
+header .htop{display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:32px;align-items:center}
+header .hphoto{width:168px}
+header .hphoto img{border-radius:13px}
+header .role{margin-bottom:13px;color:var(--tx)}
+header .role span{color:var(--ac)}
+header .cta{margin-top:20px}
+.btn-p{color:#101318}
+.navtoggle{display:none}
+.hero-proof{display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px;border-block:1px solid var(--line)}
+.hero-proof a{display:flex;align-items:center;gap:10px;padding:13px 15px 13px 0;min-height:44px}
+.hero-proof a+a{border-left:1px solid var(--line);padding-left:15px}
+.hero-proof strong{color:var(--ac);font-size:25px;white-space:nowrap;line-height:1}
+.hero-proof span{color:var(--tx2);font-size:13px;line-height:1.35}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ac2);outline-offset:4px}
+#work{padding-top:39px}
+#work .shead{margin-bottom:22px}
+.work-featured{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:20px;align-items:start}
+#faces-teaser{grid-template-columns:minmax(135px,.75fr) minmax(0,1.25fr);grid-template-rows:auto 1fr;align-items:start}
+#faces-teaser .vstage{grid-column:1;grid-row:1 / span 2;align-self:stretch;padding:13px}
+#faces-teaser .wbody,#dexter-2026 .wbody{padding:22px}
+#faces-teaser .teaser-intro{grid-column:2;align-self:start;padding-bottom:4px}
+#faces-teaser .teaser-copy{grid-column:2;align-self:start;padding-top:5px}
+#faces-teaser .wtag{letter-spacing:.06em}
+.case-detail{display:grid;grid-template-columns:80px minmax(0,1fr);align-items:start;gap:15px;margin-top:18px;padding:15px;background:#0d1015;border:1px solid var(--line);border-radius:10px}
+.case-detail img{width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;border-radius:5px;background:#090b0f}
+.case-detail h4{font-size:15px;line-height:1.42;margin-bottom:5px}
+.case-detail p{font-size:14px}
+.case-detail .wlink{font-size:13px;margin-top:8px}
+.case-disclosure{margin-top:17px;border-top:1px solid var(--line);padding-top:8px}
+.case-disclosure summary,.festival-disclosure summary{cursor:pointer;font-weight:650;line-height:1.5;padding-block:9px}
+.case-disclosure .dxgrid{margin-top:12px}
+#dexter-2026 .dxinfo{line-height:1.37;overflow-wrap:anywhere}
+.festival-disclosure{padding:7px 22px}
+.festival-disclosure .festwrap{padding-bottom:18px}
+.workflow-demo{margin:22px 0 0;max-width:825px}
+.workflow-demo figcaption{display:grid;gap:4px;margin-bottom:12px}
+.workflow-demo figcaption strong{font-size:17px}
+.workflow-demo figcaption span{font-size:14px;color:var(--tx2)}
+.vframe.vframe-wide{aspect-ratio:16/9;max-width:none;margin:0}
+.vplay[hidden]{display:none}
+.experience-reel{margin-top:28px;max-width:760px}
+.work-featured .wmeta{gap:5px}
+@media(max-width:980px){
+  .work-featured{grid-template-columns:1fr}
+  #faces-teaser{grid-template-columns:minmax(140px,210px) minmax(0,1fr)}
+}
+@media(max-width:760px){
+  nav .navright{gap:8px}
+  .navtoggle{display:inline-flex;align-items:center;min-height:44px;color:var(--tx);padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);font:inherit;font-size:14px;cursor:pointer}
+  .navlinks.is-open{position:absolute;display:grid;top:100%;right:16px;min-width:170px;padding:7px;background:var(--card);border:1px solid var(--line);border-radius:9px;box-shadow:0 12px 25px #0008;gap:0}
+  .navlinks a{display:flex;align-items:center;min-height:44px;padding:4px 12px;color:var(--tx);white-space:normal}
+  header{padding:27px 0 23px}
+  header .htop{grid-template-columns:minmax(0,1fr) 65px;gap:12px;align-items:start}
+  header .hphoto{width:65px;margin-top:4px}
+  header .hphoto img{border-radius:9px}
+  header h1{font-size:clamp(30px,8vw,40px)}
+  header .role{font-size:15px;line-height:1.4;margin-bottom:10px}
+  header .lede{font-size:14px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+  header .cta{gap:7px;margin-top:13px;margin-right:-77px}
+  header .cta .btn{padding:10px 12px;min-height:44px;font-size:13px}
+  .hero-proof{margin-top:17px}
+  .hero-proof a{display:grid;align-content:start;gap:5px;padding:9px 5px 9px 0}
+  .hero-proof a+a{padding-left:7px}
+  .hero-proof strong{font-size:19px}
+  .hero-proof span{font-size:11.5px;overflow-wrap:anywhere;word-break:keep-all}
+  #work{padding-top:26px}
+  #work .shead{margin-bottom:16px}
+  #faces-teaser{display:flex;flex-direction:column}
+  #faces-teaser .wbody{width:100%;padding:17px}
+  #faces-teaser .teaser-intro{padding-bottom:12px;align-self:stretch}
+  #faces-teaser .teaser-intro h3{margin-bottom:0}
+  #faces-teaser .teaser-copy{align-self:stretch}
+  #faces-teaser .vstage{width:100%;border-right:0;border-top:1px solid var(--line);border-bottom:0}
+  #faces-teaser .vframe{max-width:208px}
+  #dexter-2026 .wbody,#llm-3d .wbody{padding:17px}
+  .case-detail{grid-template-columns:62px minmax(0,1fr);padding:10px;gap:10px}
+  .festival-disclosure{padding-inline:14px}
+}
+
 </style>
 <script>
 /* 언어 자동 전환: 한국어 브라우저면 ko.html로 보낸다.
@@ -285,80 +369,80 @@ footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:v
 </head>
 <body>
 
-<nav><div class="wrap">
-  <div class="logo">MOOWON<span>.</span>KIM</div>
+<nav aria-label="포트폴리오 메뉴"><div class="wrap">
+  <a class="logo" href="#top">MOOWON<span>.</span>KIM</a>
   <div class="navright">
-    <div class="navlinks">
-      <a href="#work">작업</a><a href="#audience">MONO MARS</a><a href="#feature">장편</a><a href="#festivals">영화제</a><a href="#experience">경력</a><a href="#toolkit">툴킷</a><a href="#contact">연락</a>
+    <button class="navtoggle" type="button" aria-expanded="false" aria-controls="site-links">메뉴</button>
+    <div class="navlinks" id="site-links">
+      <a href="#work">주요 작업</a><a href="#audience">MONO MARS</a><a href="#experience">경력</a><a href="#contact">연락</a>
     </div>
     <a class="langsw" href="./" hreflang="en">ENGLISH</a>
   </div>
 </div></nav>
 
-<header><div class="wrap">
+<header id="top"><div class="wrap">
   <div class="htop">
     <div class="hleft">
-      <div class="eyebrow"><span class="dot"></span>크리에이티브 디렉터 · AI 필름 포지션 제안 환영</div>
       <h1>김무원</h1>
-      <div class="role">AI&nbsp;크리에이티브&nbsp;디렉터 <i>|</i> 시네마틱&nbsp;AI&nbsp;아티스트 <i>|</i> AI&nbsp;필름메이커 <i>|</i> CG&nbsp;슈퍼바이저 <i>|</i> 3D&nbsp;아티스트</div>
-      <p class="lede">
-        <b>할리우드 대작 VFX 현장에서 15년, 지금은 생성형 AI로 연출합니다.</b>
-        ILM(루카스필름) 3D 모델러에서 시작해 덱스터스튜디오 CG 슈퍼바이저,
-        CGTALE 창업자 겸 크리에이티브 디렉터를 거쳐 <b>덱스터스튜디오 AI VFX 팀장</b>을 맡았습니다.
-      </p>
+      <div class="role">AI 크리에이티브 디렉터 <span aria-hidden="true">·</span> AI VFX 리드</div>
+      <p class="lede">AI 영화를 연출하고 영화·OTT의 생성형 AI VFX를 이끕니다. VFX 경력은 15년 이상이며, ILM·덱스터스튜디오·CGTALE에서 작업했습니다.</p>
+      <div class="cta">
+        <a class="btn btn-p" href="#work">주요 작업 보기</a>
+        <a class="btn btn-s" href="./Moowon_Kim_CV_AI_Creative_2026.pdf" target="_blank" rel="noopener">이력서 내려받기 (PDF)</a>
+      </div>
     </div>
     <div class="hphoto"><img src="moowon.jpg" alt="김무원" width="720" height="728"></div>
   </div>
-  <div class="cta">
-    <a class="btn btn-p" href="#faces-teaser">▶ 티저 보기</a>
-    <a class="btn btn-s" href="https://vimeo.com/1051019078/c320c5b532" target="_blank" rel="noopener">VFX 데모 릴</a>
-    <a class="btn btn-s" href="./Moowon_Kim_CV_AI_Creative_2026.pdf" target="_blank" rel="noopener">이력서 내려받기 (PDF)</a>
-    <div class="pwhint">VFX 데모 릴은 비공개 링크입니다. 비밀번호를 물으면 <code>4754</code>를 입력하세요.</div>
-  </div>
-
-  <div class="stats">
-    <div class="stat"><div class="n"><em>25M+</em></div><div class="l">인스타그램 90일 조회수<br>(최고 게시물 680만+)</div></div>
-    <div class="stat"><div class="n"><em>165K+</em></div><div class="l">MONO MARS 팔로워<br>인스타그램 + 틱톡</div></div>
-    <div class="stat"><div class="n"><em>8</em></div><div class="l">국제 AI 영화제<br>공식 선정</div></div>
-    <div class="stat"><div class="n"><em>15년+</em></div><div class="l">VFX 경력<br>ILM · 덱스터 · CGTALE</div></div>
+  <div class="hero-proof">
+    <a href="#festivals"><strong>8</strong><span>국제 AI 영화제 선정</span></a>
+    <a href="#dexter-2026"><strong>9</strong><span>덱스터 AI VFX 프로젝트</span></a>
+    <a href="#experience"><strong>15년+</strong><span>VFX 경력</span></a>
   </div>
 </div></header>
 
 <section id="work"><div class="wrap">
   <div class="shead">
     <div class="skicker">주요 작업</div>
-    <h2>기획부터 최종 작품까지 직접 연출하고 완성합니다.</h2>
-    <p class="ssub">생성형 파이프라인 설계부터 극장용 VFX까지, 콘셉트와 연출부터 최종 완성까지 직접 합니다.</p>
+    <h2>AI 연출 · AI VFX · 제작 R&amp;D</h2>
   </div>
-
   <div class="work">
+  <div class="work-featured">
     <div class="wcard wcard-vert" id="faces-teaser">
+      <div class="wbody teaser-intro">
+        <span class="wtag">AI 단편영화 · 공식 티저 · 2025</span>
+        <h3>Faces of the Unknown — 공식 티저 (49초)</h3>
+      </div>
       <div class="vstage">
         <div class="vframe">
-          <video id="teaser-vid" controls playsinline preload="metadata" poster="./faces_teaser_poster.jpg">
+          <video id="teaser-vid" controls playsinline preload="none" poster="./faces_teaser_poster.jpg">
             <source src="./faces_teaser_49s.mp4?v=20270102" type="video/mp4">
           </video>
-          <button class="vplay" id="teaser-play" type="button" aria-label="Play teaser video">
+          <button class="vplay" id="teaser-play" type="button" aria-label="숏필름 티저 재생">
             <span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
           </button>
         </div>
       </div>
-      <div class="wbody">
-        <span class="wtag">AI 단편영화 · 공식 티저 · 2025</span>
-        <h3>Faces of the Unknown — 공식 티저 (49초)</h3>
-        <p>각본·연출·후반까지 직접 완성한 AI 네이티브 단편입니다. Cannes AI Film Awards 2026,
-        라스베이거스 AI 영화제, 서울국제AI영화제를 포함해 국제 AI 영화제 8곳에 공식 선정됐습니다.
-        12분 본편은 요청 시 별도 공유드립니다.</p>
+      <div class="wbody teaser-copy">
+        <p>각본부터 연출·후반까지 직접 완성한 AI 단편입니다. 국제 AI 영화제 8곳에 공식 선정됐으며, 본편은 요청 시 공유드립니다.</p>
         <div class="wmeta"><span class="chip">연출</span><span class="chip">생성형 영상</span><span class="chip">VFX 마감</span><span class="chip">사운드·편집</span></div>
         <a class="wlink" href="#festivals">국제 영화제 8곳 선정 내역 보기 →</a>
       </div>
     </div>
-
     <div class="wcard" id="dexter-2026">
       <div class="wbody">
         <span class="wtag">생성형 AI VFX · 2026</span>
         <h3>영화·시리즈 — 덱스터스튜디오 AI VFX 팀</h3>
         <p>덱스터스튜디오 AI VFX 팀장으로 영화·OTT 시리즈·〈동궁〉 홍보 영상을 포함한 총 9편의 생성형 AI VFX 작업을 이끌었습니다.</p>
+        <div class="case-detail">
+          <img src="posters/east_palace.jpg" alt="" width="100" height="150" loading="lazy">
+          <div>
+            <h4>넷플릭스 코리아 · 〈동궁〉 홍보 영상</h4>
+            <p>홍보 영상에 등장하는 꺼먹살이의 AI 캐릭터 제작을 담당했습니다.</p>
+            <a class="wlink" href="https://www.youtube.com/watch?v=uNH8EzpZ7dU" target="_blank" rel="noopener">넷플릭스 코리아 홍보 영상 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <details class="case-disclosure">
+          <summary>참여 프로젝트 보기</summary>
         <div class="dxgrid">
           <div class="dxcard">
             <div class="dxposter"><img src="posters/east_palace.jpg" alt="The East Palace (2026) official poster" loading="lazy"></div>
@@ -388,27 +472,56 @@ footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:v
             <div class="dxinfo"><b>미공개 작품 3편</b><br>공개 후 제목 표기</div>
           </div>
         </div>
+        </details>
         <div class="wmeta"><span class="chip">AI VFX 팀장</span><span class="chip">생성형 AI</span><span class="chip">영화·시리즈</span></div>
       </div>
     </div>
-
-    <div class="wcard">
-      <div class="vid"><iframe src="https://player.vimeo.com/video/1051019078?h=c320c5b532&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" title="Theatrical VFX Reel — ILM &amp; Dexter Studios" allow="autoplay;fullscreen;picture-in-picture;clipboard-write" allowfullscreen loading="lazy"></iframe></div>
-      <div class="wbody">
-        <span class="wtag">VFX 릴 · 장편영화</span>
-        <h3>극장용 VFX 릴 — ILM &amp; 덱스터스튜디오</h3>
-        <p>극장 개봉작에서 맡았던 모델링·텍스처링·룩뎁·라이팅 작업입니다.
-        <b>퍼시픽 림</b>, <b>스타트렉 다크니스</b>, <b>스트레인지 매직</b>(ILM 싱가포르),
-        그리고 <b>신과함께</b>, <b>쿵푸요가</b>, <b>서유기</b>(덱스터스튜디오).</p>
-        <div class="wmeta"><span class="chip">모델링</span><span class="chip">룩뎁</span><span class="chip">라이팅</span><span class="chip">CG 슈퍼비전</span></div>
-        <a class="wlink" href="https://vimeo.com/1051019078/c320c5b532" target="_blank" rel="noopener">Vimeo에서 보기 →</a>
-        <div class="pwbar">
-          <svg viewBox="0 0 24 24"><path d="M18 8h-1V6A5 5 0 0 0 7 6v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zM9 6a3 3 0 0 1 6 0v2H9V6zm3 12a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg>
-          <div class="t">비공개 릴입니다. 위 플레이어에서 바로 재생되며 로그인이 필요 없습니다. Vimeo가 비밀번호를 물으면 <code>4754</code>를 입력하세요.</div>
-        </div>
+  </div>
+  <div class="wcard" id="llm-3d">
+    <div class="wbody">
+      <span class="wtag">R&amp;D · 테스트 중</span>
+      <h3>LLM 연동 어셋 제작·씬 세팅 — 블렌더 + 마야</h3>
+      <p>Claude Code를 Blender MCP에 연결해 MONO MARS 테스트 샷의 3D 에셋 제작과 씬 구성을 지시합니다.</p>
+      <div class="fest" style="margin-top:16px">
+        <div class="fitem"><span class="fdot"></span><div><b>어셋 제작</b><br>블렌더에서 캐릭터·크리처·소품의 모델링, 재질, 털, 리그 컨트롤 제작</div></div>
+        <div class="fitem"><span class="fdot"></span><div><b>씬 세팅</b><br>블렌더에서 배경 배치, 카메라 설정, 렌더 설정</div></div>
+        <div class="fitem"><span class="fdot"></span><div><b>FX 제작·라이팅</b><br>블렌더에서 네오아크 추락 테스트의 충돌·파편·먼지 시뮬레이션과 조명 연출</div></div>
       </div>
+      <figure class="workflow-demo">
+        <figcaption><strong>Claude Code × Blender 테스트 영상 (45초)</strong><span>영상 속 테스트 샷은 Claude Code와 Blender로만 제작했습니다. 별도 합성 작업은 없습니다.</span></figcaption>
+        <div class="vframe vframe-wide">
+          <video id="blender-reel-vid" controls playsinline preload="none" poster="./blender_test_reel_poster.jpg">
+            <source src="./blender_test_reel_45s.mp4" type="video/mp4">
+          </video>
+          <button class="vplay" type="button" aria-label="45초 블렌더 테스트 영상 재생">
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          </button>
+        </div>
+      </figure>
+      <div class="wmeta"><span class="chip">LLM + 블렌더 (MCP)</span></div>
     </div>
-
+  </div>
+  <details class="wcard festival-disclosure" id="festivals">
+    <summary>국제 AI 영화제 8곳 선정 내역</summary>
+  <div class="festwrap">
+  <div class="poster">
+    <a href="#faces-teaser"><img src="faces_poster.jpg" alt="MONO MARS: Faces of the Unknown 공식 포스터" width="620" height="1106" loading="lazy"></a>
+    <div class="pcap">MONO MARS: Faces of the Unknown (2025)</div>
+  </div>
+  <div class="festcol">
+  <div class="fest">
+    <div class="fitem"><span class="fdot"></span><div>AI Film Awards <b>Cannes</b> 2026</div></div>
+    <div class="fitem"><span class="fdot"></span><div><b>Las Vegas</b> AI Film Festival</div></div>
+    <div class="fitem"><span class="fdot"></span><div><b>Seoul</b> International AI Film Festival 2025</div></div>
+    <div class="fitem"><span class="fdot"></span><div>AIFilm Awards <b>Bali</b> 2025</div></div>
+    <div class="fitem"><span class="fdot"></span><div><b>Pulse of Animation</b> Festival 2025</div></div>
+    <div class="fitem"><span class="fdot"></span><div><b>Australian AI</b> Festival 2025</div></div>
+    <div class="fitem"><span class="fdot"></span><div><b>Nikola Tesla</b> Film Festival 2025</div></div>
+    <div class="fitem"><span class="fdot"></span><div><b>Hollywood</b> AI Short Film Awards 2026</div></div>
+  </div>
+  </div>
+  </div>
+  </details>
   </div>
 </div></section>
 
@@ -574,32 +687,6 @@ footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:v
   </div>
 </div></section>
 
-<section id="festivals"><div class="wrap">
-  <div class="shead">
-    <div class="skicker">수상 · 선정</div>
-    <h2>국제 AI 영화제 8관 선정</h2>
-    <p class="ssub"><i>Faces of the Unknown</i>(2025) — 툴을 다루는 솜씨가 아니라 연출과 안목을 외부에서 검증받은 결과입니다.</p>
-  </div>
-  <div class="festwrap">
-  <div class="poster">
-    <a href="#faces-teaser"><img src="faces_poster.jpg" alt="MONO MARS: Faces of the Unknown 공식 포스터" width="620" height="1106" loading="lazy"></a>
-    <div class="pcap">MONO MARS: Faces of the Unknown (2025)</div>
-  </div>
-  <div class="festcol">
-  <div class="fest">
-    <div class="fitem"><span class="fdot"></span><div>AI Film Awards <b>Cannes</b> 2026</div></div>
-    <div class="fitem"><span class="fdot"></span><div><b>Las Vegas</b> AI Film Festival</div></div>
-    <div class="fitem"><span class="fdot"></span><div><b>Seoul</b> International AI Film Festival 2025</div></div>
-    <div class="fitem"><span class="fdot"></span><div>AIFilm Awards <b>Bali</b> 2025</div></div>
-    <div class="fitem"><span class="fdot"></span><div><b>Pulse of Animation</b> Festival 2025</div></div>
-    <div class="fitem"><span class="fdot"></span><div><b>Australian AI</b> Festival 2025</div></div>
-    <div class="fitem"><span class="fdot"></span><div><b>Nikola Tesla</b> Film Festival 2025</div></div>
-    <div class="fitem"><span class="fdot"></span><div><b>Hollywood</b> AI Short Film Awards 2026</div></div>
-  </div>
-  </div>
-  </div>
-</div></section>
-
 <section id="experience"><div class="wrap">
   <div class="shead">
     <div class="skicker">경력</div>
@@ -637,25 +724,28 @@ footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:v
       <div class="tdesc">참여작: <i>퍼시픽 림</i>(2013), <i>스타트렉 다크니스</i>(2013), <i>스트레인지 매직</i>(2015).</div>
     </div>
   </div>
+    <div class="wcard experience-reel" id="theatrical-reel">
+      <div class="vid"><iframe src="https://player.vimeo.com/video/1051019078?h=c320c5b532&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" title="Theatrical VFX Reel — ILM &amp; Dexter Studios" allow="autoplay;fullscreen;picture-in-picture;clipboard-write" allowfullscreen loading="lazy"></iframe></div>
+      <div class="wbody">
+        <span class="wtag">VFX 릴 · 장편영화</span>
+        <h3>극장용 VFX 릴 — ILM &amp; 덱스터스튜디오</h3>
+        <p>극장 개봉작에서 맡았던 모델링·텍스처링·룩뎁·라이팅 작업입니다.
+        <b>퍼시픽 림</b>, <b>스타트렉 다크니스</b>, <b>스트레인지 매직</b>(ILM 싱가포르),
+        그리고 <b>신과함께</b>, <b>쿵푸요가</b>, <b>서유기</b>(덱스터스튜디오).</p>
+        <div class="wmeta"><span class="chip">모델링</span><span class="chip">룩뎁</span><span class="chip">라이팅</span><span class="chip">CG 슈퍼비전</span></div>
+        <a class="wlink" href="https://vimeo.com/1051019078/c320c5b532" target="_blank" rel="noopener">Vimeo에서 보기 →</a>
+        <div class="pwbar">
+          <svg viewBox="0 0 24 24"><path d="M18 8h-1V6A5 5 0 0 0 7 6v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zM9 6a3 3 0 0 1 6 0v2H9V6zm3 12a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg>
+          <div class="t">비공개 릴입니다. 위 플레이어에서 바로 재생되며 로그인이 필요 없습니다. Vimeo가 비밀번호를 물으면 <code>4754</code>를 입력하세요.</div>
+        </div>
+      </div>
+    </div>
 </div></section>
 
 <section id="toolkit"><div class="wrap">
   <div class="shead">
     <div class="skicker">툴킷</div>
     <h2>작업 스택</h2>
-  </div>
-  <div class="wcard" id="llm-3d" style="margin-bottom:16px">
-    <div class="wbody">
-      <span class="wtag">R&amp;D · 테스트 중</span>
-      <h3>LLM 연동 어셋 제작·씬 세팅 — 블렌더 + 마야</h3>
-      <p>Claude Code를 Blender MCP에 연결해 MONO MARS 테스트 샷의 3D 에셋 제작과 씬 구성을 지시합니다.</p>
-      <div class="fest" style="margin-top:16px">
-        <div class="fitem"><span class="fdot"></span><div><b>어셋 제작</b><br>블렌더에서 캐릭터·크리처·소품의 모델링, 재질, 털, 리그 컨트롤 제작</div></div>
-        <div class="fitem"><span class="fdot"></span><div><b>씬 세팅</b><br>블렌더에서 배경 배치, 카메라 설정, 렌더 설정</div></div>
-        <div class="fitem"><span class="fdot"></span><div><b>FX 제작·라이팅</b><br>블렌더에서 네오아크 추락 테스트의 충돌·파편·먼지 시뮬레이션과 조명 연출</div></div>
-      </div>
-      <div class="wmeta"><span class="chip">LLM + 블렌더 (MCP)</span></div>
-    </div>
   </div>
   <div class="tools">
     <div class="tgroup"><h4>영상 생성</h4><div class="tlist">
@@ -834,17 +924,46 @@ footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:v
 </script>
 
 <script>
-/* Teaser poster play overlay toggle */
+/* Portfolio navigation, disclosures, and video controls */
 (function(){
-  var v = document.getElementById('teaser-vid');
-  var b = document.getElementById('teaser-play');
-  if(!v || !b) return;
-  b.addEventListener('click', function(){
-    v.play().catch(function(){});
+  var toggle = document.querySelector('.navtoggle');
+  var nav = document.getElementById('site-links');
+  function menu(open) {
+    nav.classList.toggle('is-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+  }
+  toggle.addEventListener('click', function(){ menu(toggle.getAttribute('aria-expanded') !== 'true'); });
+  nav.addEventListener('click', function(event){ if (event.target.closest('a')) menu(false); });
+  document.addEventListener('keydown', function(event){
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      menu(false);
+      toggle.focus();
+    }
   });
-  v.addEventListener('play', function(){ b.classList.add('playing'); });
-  v.addEventListener('pause', function(){ b.classList.remove('playing'); });
-  v.addEventListener('ended', function(){ b.classList.remove('playing'); });
+  function revealFestivalList(){
+    if (location.hash === '#festivals') {
+      var details = document.getElementById('festivals');
+      if (!details.open) {
+        details.open = true;
+        details.scrollIntoView({block:'start'});
+      }
+    }
+  }
+  document.querySelectorAll('a[href="#festivals"]').forEach(function(link){
+    link.addEventListener('click', function(){ document.getElementById('festivals').open = true; });
+  });
+  window.addEventListener('hashchange', revealFestivalList);
+  revealFestivalList();
+  document.querySelectorAll('.vframe .vplay').forEach(function(button){
+    var video = button.parentElement.querySelector('video');
+    button.addEventListener('click', function(){ video.play().catch(function(){}); });
+    video.addEventListener('playing', function(){
+      var wasFocused = document.activeElement === button;
+      button.hidden = true;
+      if (wasFocused) video.focus({preventScroll:true});
+    });
+    video.addEventListener('ended', function(){ button.hidden = false; });
+  });
 })();
 </script>
 
